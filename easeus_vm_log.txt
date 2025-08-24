@@ -1,0 +1,5 @@
+16:22:51:887 P:[1220]-T:[4204] IndirectDisplay::IndirectDeviceContext::InitAdapter:131 Status:c0000718
+18:10:37:714 P:[1220]-T:[8440] IndirectDisplay::IndirectDeviceContext::InitAdapter:131 Status:c0000718
+18:10:58:730 P:[1220]-T:[5004] IndirectDisplay::IndirectDeviceContext::InitAdapter:131 Status:c0000718
+19:05:00:720 P:[1220]-T:[8440] IndirectDisplay::IndirectDeviceContext::InitAdapter:131 Status:c0000718
+23:12:13:723 P:[1220]-T:[8440] IndirectDisplay::IndirectDeviceContext::InitAdapter:131 Status:c0000718
